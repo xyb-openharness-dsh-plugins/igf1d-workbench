@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/igf1d-workbench",
+  "title": "原发性IGF-1缺乏症患者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/igf1d-workbench",
+  "description": "原发性胰岛素样生长因子-1 缺乏症（PIGFD / Laron 综合征 · 罕见病 #65）专科全流程工作台",
+  "slug": "igf1d-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "原发性IGF-1缺乏症患儿家长、儿科内分泌/遗传罕见病专科医生",
+  "scenario": "rhIGF-1餐后注射低血糖防线监护、身高SDS与年生长速率追踪、IGF-1/IGFBP-3水平与扁桃体睡眠AHI监测、真实世界临床试验匹配",
+  "coreFlow": [
+    "进入看板查看当前档案、rhIGF-1餐后注射防低血糖警示与rhGH无效提示",
+    "录入身高SDS、生长速率、血清IGF-1、餐前血糖与睡眠AHI指数",
+    "在一图秀中对照rhIGF-1治疗泳道与多指标趋势",
+    "在临床研究模块匹配真实试验"
+  ],
+  "completion": "输出标准化指标趋势、3D 翻转卡、一图秀多指标图表与试验推荐"
+}
